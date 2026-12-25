@@ -1,0 +1,6 @@
+# Local editor and temporary files
+.DS_Store
+*.swp
+*.tmp
+.env
+node_modules/
