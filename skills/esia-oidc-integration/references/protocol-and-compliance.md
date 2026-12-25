@@ -10,8 +10,9 @@
 | [Методические рекомендации ЕСИА](https://digital.gov.ru/documents/metodicheskie-rekomendaczii-po-ispolzovaniyu-esia) | Функциональный протокол, данные, подпись и проверки |
 | [Публикация 3.67 от 25.11.2026](https://sc.digital.gov.ru/web/guest/documents/-/document_library/03jzkn2sfJTq/view_file/11637899) | Версия, обнаруженная на дату проверки; перед внедрением нужно открыть полный актуальный PDF |
 | [Методика 3.66, архивная копия регионального органа](https://oepak.alregn.ru/upload/esia/metrekesia_366.pdf) | Доступный полный текст для предварительного анализа, не заменяет более свежую версию |
-| [Регламент 2.55, п. 9.1](https://sudact.ru/law/reglament-informatsionnogo-vzaimodeistviia-uchastnikov-s-operatorom-esia/reglament-edinoi-sistemy-identifikatsii-i_4/9-poriadok-podkliucheniia-is-k_1/9.1-preduslovie-protsessa/) | Условия тестового подключения и выбора средств защиты |
-| [Регламент 2.55, п. 10.1](https://sudact.ru/law/reglament-informatsionnogo-vzaimodeistviia-uchastnikov-s-operatorom-esia/reglament-edinoi-sistemy-identifikatsii-i_4/10-poriadok-soglasovaniia-podkliucheniia-is_4/10.1-preduslovie-protsessa/) | Условия промышленного подключения, API Gateway, переходный период |
+| [Официальная публикация регламента 2.55](https://sc.digital.gov.ru/documents/-/document_library/03jzkn2sfJTq/view_file/11025825) | Текущая на дату проверки редакция; полный текст сверять на официальном портале |
+| [Регламент 2.55, п. 9.1 (зеркало)](https://sudact.ru/law/reglament-informatsionnogo-vzaimodeistviia-uchastnikov-s-operatorom-esia/reglament-edinoi-sistemy-identifikatsii-i_4/9-poriadok-podkliucheniia-is-k_1/9.1-preduslovie-protsessa/) | Условия тестового подключения и выбора средств защиты |
+| [Регламент 2.55, п. 10.1 (зеркало)](https://sudact.ru/law/reglament-informatsionnogo-vzaimodeistviia-uchastnikov-s-operatorom-esia/reglament-edinoi-sistemy-identifikatsii-i_4/10-poriadok-soglasovaniia-podkliucheniia-is_4/10.1-preduslovie-protsessa/) | Условия промышленного подключения, API Gateway, переходный период |
 | [Ситуационный центр](https://sc.digital.gov.ru/) | Официальная информация и обращения оператору по вопросам доступа |
 
 ## Что проверять для реализации
@@ -24,7 +25,7 @@
 | Обмен | Б.6.5 | `/v3/te`, одноразовый код, порядок подписываемых значений, новое состояние запроса обмена, тип подписи и кодирование |
 | Извлечение ID | Б.6.6 и Б.7 | Подпись ID token, источник, получатель, срок; OID. Изучить реальный формат `sub` и вложенного OID, не принимать несовпадающий или отсутствующий идентификатор без оснований. |
 | Выход | Б.6.7 | Обязательства при завершении сессии и проверка разрешённых адресов возврата |
-| API Gateway | Б.9.1–Б.9.3 | Подтверждённая среда и параметры доступа, обработка официальным шлюзом, поддерживаемая версия методов |
+| API Gateway | Б.6.4, Б.9.1–Б.9.3 | Подтверждённая среда и параметры доступа, обработка официальным шлюзом, поддерживаемая версия методов |
 | Безопасность | Д.1.2–Д.1.6 | Допустимые средства подписи, оценка влияния на них, условия использования средств защиты и канала, конфигурация |
 
 В версии 3.66 примеры и текст Б.7 не полностью совпадают: словесное описание идентификационного маркера указывает определённый тип, пример заголовка иной; список атрибутов включает `sub` и `aud`, пример payload показывает только часть полей. Поэтому не копировать пример как единственный точный контракт. Сверить новейшую документацию и фактические разрешённые тестовые ответы. Не отключать обязательные проверки для совместимости.
