@@ -29,6 +29,7 @@ Agent Skill для разработки и ревью интеграции с Е
 - [Критерии ревью и проверки](skills/esia-oidc-integration/references/review-checklist.md).
 - [Исследование альтернатив](docs/research.md).
 - [Проверка готовности](docs/validation.md).
+- [Сценарии для независимых проверок](evals/evals.json).
 
 ## Статус
 
