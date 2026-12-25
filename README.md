@@ -20,6 +20,12 @@ Agent Skill для разработки и ревью интеграции с Е
 
 Навык оформлен по открытой спецификации [Agent Skills](https://agentskills.io/specification).
 
+Установка через [Skills CLI](https://www.skills.sh/docs/cli) в текущий проект:
+
+```bash
+npx skills add shvyrev/esia-oidc-skill --skill esia-oidc-integration
+```
+
 Для локальной установки скопируйте папку `skills/esia-oidc-integration` в каталог навыков вашего агента. В агентах, поддерживающих общий каталог `~/.agents/skills`, можно использовать символическую ссылку на эту папку в локально клонированном репозитории. Не заменяйте существующий навык с тем же именем без проверки.
 
 Пример запроса агенту:
