@@ -41,7 +41,8 @@
 
 - [OpenID Connect Core 1.0, §3.1.3.7 и §5.7](https://openid.net/specs/openid-connect-core-1_0.html) — валидация ID token и устойчивость идентичности.
 - [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html) — актуальные рекомендации безопасности OAuth. Не переносить специфику S256 на неподтверждённый метод ЕСИА.
-- [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725.html) — проверка алгоритмов, ключей, типов и назначений JWT.
+- [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725.html) — проверка алгоритмов, ключей, типов и назначений JWT, разделы 3.1 и 3.10 о доверенной конфигурации и опасных ссылках в токене.
+- [RFC 7519, раздел 4](https://www.rfc-editor.org/rfc/rfc7519.html#section-4) — уникальность имён утверждений. Для этого навыка выбран более строгий безопасный вариант: отклонять неоднозначные токены с дублями критичных полей.
 - [OWASP ASVS 5.0.0](https://asvs.owasp.org/) — использовать применимые разделы V6–V7, V9–V12, V13. Документировать неприменимые и ещё непроверенные требования. [V10.1](https://cornucopia.owasp.org/taxonomy/asvs-5.0/10-oauth-and-oidc/01-generic-oauth-and-oidc-security), [V10.2](https://cornucopia.owasp.org/taxonomy/asvs-5.0/10-oauth-and-oidc/02-oauth-client), [V10.5](https://cornucopia.owasp.org/taxonomy/asvs-5.0/10-oauth-and-oidc/05-oidc-client).
 
 ## Примеры источников криптопровайдера
